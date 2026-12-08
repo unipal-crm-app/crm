@@ -93,7 +93,7 @@ function render(){
     <button class="cta" id="go" ${busy||!slot?'disabled':''}>${busy?'جارٍ الحجز...':'تأكيد الحجز'+(slot?' — '+day+' '+slot:'')}</button></div>`;
   app.querySelectorAll('[data-day]').forEach(b=>b.onclick=()=>{day=b.dataset.day;slot='';sync();render()});
   app.querySelectorAll('[data-slot]').forEach(b=>b.onclick=()=>{slot=b.dataset.slot;sync();render()});
-  const g=id=>app.querySelector(id);if(g('#f-name')){g('#f-name').oninput=e=>name=e.target.value;g('#f-phone').oninput=e=>phone=e.target.value;g('#f-email').oninput=e=>email=e.target.value;g('#f-company').oninput=e=>company=e.target.value;g('#f-notes').oninput=e=>notes=e.target.value;g('#go').onclick=submit}}
+  const g=id=>app.querySelector(id);if(g('#f-name')){g('#f-name').oninput=e=>name=e.target.value;g('#f-phone').oninput=e=>phone=e.target.value;g('#f-email').oninput=e=>email=e.target.value;g('#f-company').oninput=e=>company=e.target.value;g('#f-notes').oninput=e=>notes=e.target.value;g('#go').onclick=submit}
 }
 function sync(){err=''}
 async function submit(){
